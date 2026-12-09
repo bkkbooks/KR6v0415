@@ -8,23 +8,23 @@ body:
   hash: sha256:f9c6d3fd194fa746f4026551cac87ec4502ad83fe20b6bbe73f554c43cd62de3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 天目中峯和尚廣錄卷第二十七之上, id: KR6v0415_B_27a-juan-start, juan_n: 27a, jhead: 天目中峯和尚廣錄卷第二十七之上}
-  - {type: 其他, offset: 12, content: 偈頌（七言長篇）, id: KR6v0415_B_27a-mulu-1, level: '1'}
-  - {type: 其他, offset: 14, content: 幻住菴歌, id: KR6v0415_B_27a-mulu-2, level: '2'}
-  - {type: 其他, offset: 263, content: 十二時歌, id: KR6v0415_B_27a-mulu-3, level: '2'}
-  - {type: 其他, offset: 610, content: 道要歌, id: KR6v0415_B_27a-mulu-4, level: '2'}
-  - {type: 其他, offset: 811, content: 皮袋子歌, id: KR6v0415_B_27a-mulu-5, level: '2'}
-  - {type: 其他, offset: 1486, content: 警策歌, id: KR6v0415_B_27a-mulu-6, level: '2'}
-  - {type: 其他, offset: 2175, content: 即心菴歌, id: KR6v0415_B_27a-mulu-7, level: '2'}
-  - {type: 其他, offset: 2502, content: 翠巖杭上人省師靈巖, id: KR6v0415_B_27a-mulu-8, level: '2'}
-  - {type: 其他, offset: 2648, content: 寄實西堂, id: KR6v0415_B_27a-mulu-9, level: '2'}
-  - {type: 其他, offset: 2791, content: 恭上人, id: KR6v0415_B_27a-mulu-10, level: '2'}
-  - {type: 其他, offset: 2955, content: 戒上人遊江淮, id: KR6v0415_B_27a-mulu-11, level: '2'}
-  - {type: 其他, offset: 3081, content: 珙藏主化藏經, id: KR6v0415_B_27a-mulu-12, level: '2'}
-  - {type: 其他, offset: 3251, content: 寄此道監寺, id: KR6v0415_B_27a-mulu-13, level: '2'}
-  - {type: 其他, offset: 3639, content: 送吉上人之江西下高峯和尚遺書, id: KR6v0415_B_27a-mulu-14, level: '2'}
-  - {type: 其他, offset: 3793, content: 別絕際, id: KR6v0415_B_27a-mulu-15, level: '2'}
-  - {type: 其他, offset: 3958, content: 開爐日示祖上人, id: KR6v0415_B_27a-mulu-16, level: '2'}
-  - {type: 其他, offset: 4073, content: 坐禪箴, id: KR6v0415_B_27a-mulu-17, level: '2'}
+  - {type: 'cbeta:mulu', offset: 12, content: 偈頌（七言長篇）, id: KR6v0415_B_27a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14, content: 幻住菴歌, id: KR6v0415_B_27a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 263, content: 十二時歌, id: KR6v0415_B_27a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 610, content: 道要歌, id: KR6v0415_B_27a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 811, content: 皮袋子歌, id: KR6v0415_B_27a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1486, content: 警策歌, id: KR6v0415_B_27a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2175, content: 即心菴歌, id: KR6v0415_B_27a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2502, content: 翠巖杭上人省師靈巖, id: KR6v0415_B_27a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2648, content: 寄實西堂, id: KR6v0415_B_27a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2791, content: 恭上人, id: KR6v0415_B_27a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2955, content: 戒上人遊江淮, id: KR6v0415_B_27a-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3081, content: 珙藏主化藏經, id: KR6v0415_B_27a-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3251, content: 寄此道監寺, id: KR6v0415_B_27a-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3639, content: 送吉上人之江西下高峯和尚遺書, id: KR6v0415_B_27a-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3793, content: 別絕際, id: KR6v0415_B_27a-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3958, content: 開爐日示祖上人, id: KR6v0415_B_27a-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4073, content: 坐禪箴, id: KR6v0415_B_27a-mulu-17, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4542, content: 天目中峯和尚廣錄卷第二十七之上, id: KR6v0415_B_27a-juan-end, juan_n: 27a, jhead: 天目中峯和尚廣錄卷第二十七之上}
 metadata:
   title: 天目中峰廣錄
@@ -34,4 +34,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B25/B25n0145.xml
     old_id: B25n0145
-hash: sha256:973abaf7793dee1f85edbff7176d20ca83cd2b334805c3d35fe61c7277cdf7c8
+hash: sha256:3dfc1595537f98e55fdf3c32fc8eb2e8f9bbe60981a462a205b50436001adb97

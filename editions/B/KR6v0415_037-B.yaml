@@ -8,17 +8,17 @@ body:
   hash: sha256:50362ccfc75f0c1f160d9f1251321b263f47c9d378b3420057fef454e0b21ace
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 天目中峯和尚廣錄卷第二十七之下, id: KR6v0415_B_27b-juan-start, juan_n: 27b, jhead: 天目中峯和尚廣錄卷第二十七之下}
-  - {type: 其他, offset: 12, content: 偈頌（七言長篇）, id: KR6v0415_B_27b-mulu-1, level: '1'}
-  - {type: 其他, offset: 14, content: 送斷崖禪師遊五臺, id: KR6v0415_B_27b-mulu-2, level: '2'}
-  - {type: 其他, offset: 185, content: 扣皖山隱者, id: KR6v0415_B_27b-mulu-3, level: '2'}
-  - {type: 其他, offset: 323, content: 送儔都寺監收, id: KR6v0415_B_27b-mulu-4, level: '2'}
-  - {type: 其他, offset: 504, content: 送燈副寺監𭣣, id: KR6v0415_B_27b-mulu-5, level: '2'}
-  - {type: 其他, offset: 656, content: 秋夜述古, id: KR6v0415_B_27b-mulu-6, level: '2'}
-  - {type: 其他, offset: 854, content: 留別馮居士, id: KR6v0415_B_27b-mulu-7, level: '2'}
-  - {type: 其他, offset: 994, content: 贈鏡堂一洲二座主, id: KR6v0415_B_27b-mulu-8, level: '2'}
-  - {type: 其他, offset: 1155, content: 送聞上人歸南山, id: KR6v0415_B_27b-mulu-9, level: '2'}
-  - {type: 其他, offset: 1334, content: 船居述懷, id: KR6v0415_B_27b-mulu-10, level: '2'}
-  - {type: 其他, offset: 1597, content: 火記, id: KR6v0415_B_27b-mulu-11, level: '2'}
+  - {type: 'cbeta:mulu', offset: 12, content: 偈頌（七言長篇）, id: KR6v0415_B_27b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14, content: 送斷崖禪師遊五臺, id: KR6v0415_B_27b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 185, content: 扣皖山隱者, id: KR6v0415_B_27b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 323, content: 送儔都寺監收, id: KR6v0415_B_27b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 504, content: 送燈副寺監𭣣, id: KR6v0415_B_27b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 656, content: 秋夜述古, id: KR6v0415_B_27b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 854, content: 留別馮居士, id: KR6v0415_B_27b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 994, content: 贈鏡堂一洲二座主, id: KR6v0415_B_27b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1155, content: 送聞上人歸南山, id: KR6v0415_B_27b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1334, content: 船居述懷, id: KR6v0415_B_27b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1597, content: 火記, id: KR6v0415_B_27b-mulu-11, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1884, content: 天目中峯和尚廣錄卷第二十七之下, id: KR6v0415_B_27b-juan-end, juan_n: 27b, jhead: 天目中峯和尚廣錄卷第二十七之下}
 metadata:
   title: 天目中峰廣錄
@@ -28,4 +28,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B25/B25n0145.xml
     old_id: B25n0145
-hash: sha256:2c5806c0f4db00f9375ff340bd3df5c3416bcde2ad5f1246d775f4545e678123
+hash: sha256:ae803766f2e9f927a706287d022108103c91614dbefb2210224cecb700963e72

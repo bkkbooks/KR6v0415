@@ -8,7 +8,7 @@ body:
   hash: sha256:713ed5544bf9a2aa6ead6e99cf44ff374b71410023cd974b2cfdcaa2f48cd328
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 天目中峯和尚廣錄卷第十二之上, id: KR6v0415_B_12a-juan-start, juan_n: 12a, jhead: 天目中峯和尚廣錄卷第十二之上}
-  - {type: 其他, offset: 9, content: 信心銘闢義解上, id: KR6v0415_B_12a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 信心銘闢義解上, id: KR6v0415_B_12a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6682, content: 天目中峯和尚廣錄卷第十二之上, id: KR6v0415_B_12a-juan-end, juan_n: 12a, jhead: 天目中峯和尚廣錄卷第十二之上}
 metadata:
   title: 天目中峰廣錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B25/B25n0145.xml
     old_id: B25n0145
-hash: sha256:d67458ca5e63d622d24b86a7b8b9440e16eba2fb4b7dc02e468f3f770989ad94
+hash: sha256:9744210dd21b79433877f6a6122e4f06f980599de939fb5d779e47f0237e05fb

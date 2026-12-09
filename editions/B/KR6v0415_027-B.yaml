@@ -8,7 +8,7 @@ body:
   hash: sha256:7f87e069344980ecc14c735372c7d43b76fc695c2baf643c12ff5db75116f62b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 天目中峯和尚廣錄卷第十八之下, id: KR6v0415_B_18b-juan-start, juan_n: 18b, jhead: 天目中峯和尚廣錄卷第十八之下}
-  - {type: 其他, offset: 12, content: 東語西話下, id: KR6v0415_B_18b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 12, content: 東語西話下, id: KR6v0415_B_18b-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4596, content: 天目中峯和尚廣錄卷第十八之下, id: KR6v0415_B_18b-juan-end, juan_n: 18b, jhead: 天目中峯和尚廣錄卷第十八之下}
 metadata:
   title: 天目中峰廣錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B25/B25n0145.xml
     old_id: B25n0145
-hash: sha256:902a7b5ae3dc1423a404ae13b3c66667a45853089bd8e7fca0d044c086112fc3
+hash: sha256:1c0142265682e3242fe07da053139ff87c1b3eec51dd2d3b900748575907a2f9
